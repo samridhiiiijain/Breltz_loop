@@ -89,23 +89,34 @@ The problems span multiple departments and stages of the customer journey. Rathe
 
 ### Platform Workflow
 
-```mermaid
-flowchart TD
-    A["Business Overview<br/>Spot losses and priority issues"]
-    B["Return Intelligence<br/>Find return patterns and inspect orders"]
-    C["Growth Intelligence<br/>Compare ad performance before and after refunds"]
-    D["Customer Intelligence<br/>Understand complaints and identify customers needing help"]
-    E["Product & Creative Audit<br/>Check claims, listings and approve corrections"]
-    F["Prevention & Actions<br/>Assign corrections, review COD and assistance cases,<br/>and measure later outcomes"]
-
-    A --> B
-    B --> C
-    B --> D
-    C --> E
-    D --> E
-    D --> F
-    E --> F
-    F -->|Review results| A
+```text
+                  BUSINESS OVERVIEW
+              Spot losses and priority issues
+                           |
+                           v
+                 RETURN INTELLIGENCE
+            Find patterns and inspect orders
+                           |
+               +-----------+-----------+
+               |                       |
+               v                       v
+      GROWTH INTELLIGENCE      CUSTOMER INTELLIGENCE
+      Review ad performance    Understand complaints
+         after refunds         and identify help needed
+               |                       |
+               +-----------+-----------+
+                           |
+                           v
+              PRODUCT & CREATIVE AUDIT
+           Check claims, listings and corrections
+                           |
+                           v
+                PREVENTION & ACTIONS
+         Assign changes, review COD and assistance,
+                 and measure later outcomes
+                           |
+                           v
+              CEO REVIEWS BUSINESS OUTCOMES
 ```
 
 Connect data → Identify problems → Investigate evidence → Verify causes → Assign corrective actions → Implement interventions → Measure outcomes.
